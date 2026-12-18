@@ -40,14 +40,41 @@
   // Im Text mit #abk("KI") verwenden. Die erste Verwendung schreibt die Langform
   // aus; das Abkürzungsverzeichnis listet nur, was auch benutzt wurde.
   abkuerzungen: (
-    "KI": "Künstliche Intelligenz",
-    "OOP": "Objektorientierte Programmierung",
-    "API": "Application Programming Interface",
+    "KLR": "Kosten- und Leistungsrechnung",
+    "BAB": "Betriebsabrechnungsbogen",
+    "MEK": "Materialeinzelkosten",
+    "MGK": "Materialgemeinkosten",
+    "FEK": "Fertigungseinzelkosten",
+    "FGK": "Fertigungsgemeinkosten",
+    "HK": "Herstellkosten",
+    "VwGK": "Verwaltungsgemeinkosten",
+    "VtGK": "Vertriebsgemeinkosten",
+    "SK": "Selbstkosten",
+    "BVP": "Barverkaufspreis",
+    "ZVP": "Zielverkaufspreis",
+    "LVP": "Listenverkaufspreis",
+    "DB": "Deckungsbeitrag",
+    "BEP": "Break-even-Point",
+    "SV": "Sozialversicherung",
+    "AG": "Arbeitgeber",
+    "FAZ": "Frühester Anfangszeitpunkt",
+    "FEZ": "Frühester Endzeitpunkt",
+    "SAZ": "Spätester Anfangszeitpunkt",
+    "SEZ": "Spätester Endzeitpunkt",
+    "GP": "Gesamtpuffer",
+    "FP": "Freier Puffer",
   ),
 )
 
 // --- Kapitel ---------------------------------------------------------------------------
-#include "Content/01-sortierverfahren.typ"
+#include "Content/00-ueberblick.typ"
+#include "Content/01-personalkostensatz.typ"
+#include "Content/02-bab.typ"
+#include "Content/03-kalkulation.typ"
+#include "Content/04-deckungsbeitrag.typ"
+#include "Content/05-ablauforganisation.typ"
+#include "Content/06-gantt-netzplan.typ"
 
 // --- Literaturverzeichnis ---------------------------------------------------------------
-#literaturverzeichnis(datei: "/Bibliography/literatur.bib")
+// Erst einschalten, wenn in Bibliography/literatur.bib Quellen stehen:
+// #literaturverzeichnis(datei: "/Bibliography/literatur.bib")
